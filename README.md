@@ -7,4 +7,5 @@ Steps to reproduce:
 5. Click "Home" link
 
 Expected: See same number
+
 Actual: Blocks on generating new number
